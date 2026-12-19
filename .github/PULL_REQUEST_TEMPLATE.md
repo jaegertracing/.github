@@ -8,6 +8,12 @@ such an issue is not accepted and may be closed without review. If the issue
 you are fixing does not carry the label, ask on that issue whether the
 maintainers would accept a contribution. See
 https://github.com/jaegertracing/jaeger/blob/main/CONTRIBUTING_GUIDELINES.md#link-each-pull-request-to-an-issue
+
+⚠️ Pull requests must follow the contributing guidelines:
+https://github.com/jaegertracing/jaeger/blob/main/CONTRIBUTING_GUIDELINES.md
+If a pull request does not meet the guidelines, maintainers may close it
+without review. If a user repeatedly violates the guidelines, we may ban that
+user from the `jaegertracing` organization.
 -->
 
 ## Which problem is this PR solving?
