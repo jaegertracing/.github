@@ -6,6 +6,10 @@ body:
   - type: markdown
     attributes:
       value: |
+        ⚠️ **Bug reports must follow the [rules for bug reports](https://github.com/jaegertracing/jaeger/blob/main/CONTRIBUTING_GUIDELINES.md#bug-reports) in the contributing guidelines.**
+        If a bug report does not meet the guidelines, maintainers may close it without review.
+        If a user repeatedly violates the guidelines, we may ban that user from the `jaegertracing` organization.
+
         Welcome to the Jaeger project! 👋🎉 Thanks for taking the time to fill out this bug report.
 
         Before you post:
@@ -15,6 +19,17 @@ body:
           If you don't have a CNCF Slack account, you may sign up at: https://slack.cncf.io/.
 
         Additional information helps us troubleshoot the issue faster.
+  - type: dropdown
+    id: discovery
+    attributes:
+      label: How did you find this bug?
+      description: Choose "I was looking for bugs" if that is how you found the bug, even if you reproduced it in a running Jaeger afterwards.
+      options:
+        - I ran into it while using Jaeger in production
+        - I ran into it while using Jaeger in a test or demo setup (for example all-in-one on a laptop, HotROD)
+        - I was looking for bugs (reading or scanning the code, fuzzing, or probing Jaeger with a tool, with or without AI)
+    validations:
+      required: true
   - type: textarea
     id: what-happened
     attributes:
